@@ -15,7 +15,7 @@ while True:
                 average_score = sum(scores) / len(scores)
                 print(f"{name}: {scores} 平均分: {average_score:.2f}")
 
-        if choice == "2":
+        elif choice == "2":
             name = input("姓名: ").strip()
             if not name:
                 print("姓名不能为空")
