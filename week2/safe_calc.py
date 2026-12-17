@@ -10,8 +10,6 @@ while True:
     try:
         a = float(a)
         b = float(b)
-        if b == 0:
-            raise Exception("除数不能为 0")
         if op == "+":
             print(a + b)
         elif op == "-":
@@ -24,5 +22,6 @@ while True:
             print("不支持的运算符")
     except ValueError:
         print("请输入数字")
-    except Exception as e:
-        print("发生错误", e)
+    except ZeroDivisionError:
+        print("除数不能为 0")
+
