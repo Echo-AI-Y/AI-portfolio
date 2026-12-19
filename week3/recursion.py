@@ -18,12 +18,3 @@ def sum_list(nums):
     return nums[0] + sum_list(nums[1:])
 
 print("sum =", sum_list([1, 2, 3, 4, 5]))
-
-# 斐波那契数列
-def fun(n):
-    if n == 1:
-        return 1
-    if n == 2:
-        return 1
-    return fun(n - 1) + fun(n - 2)
-print("fib(10) =", fun(10))
