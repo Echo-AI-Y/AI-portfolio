@@ -8,8 +8,8 @@ students = [
 
 with open("students.json", "w", encoding="utf-8") as f:
     # json.dump() 将 Python 对象写入 JSON 文件
-    # ensure_ascii=False
-    # indent=2 缩进2个字符
+    # ensure_ascii=False 避免 ASCII 码字符被转义
+    # indent=2 缩进2个字符，使 JSON 文件更易读
     json.dump(students, f, ensure_ascii=False, indent=2)
 
 with open("students.json", "r", encoding="utf-8") as f:
