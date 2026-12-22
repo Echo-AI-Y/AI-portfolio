@@ -2,7 +2,7 @@ import numpy as np
 
 a = np.array([1, 2, 3, 4])
 print("一维数组:", a)
-# shape 表示每个元素的个数，dtype 表示数据类型
+# shape 表示各维度的长度，dtype 表示数据类型
 print("形状:", a.shape, "类型:", a.dtype)
 
 A = np.array([[1, 2], [3, 4]])
