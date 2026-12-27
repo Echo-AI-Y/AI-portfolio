@@ -24,7 +24,9 @@ for _ in range(2000):
     # 误差
     err = pred - y
     # 更新截距和斜率
+    # 对b求偏导
     b -= lr * (2 / n) * err.sum()  # 梯度下降更新截距
+    # 对k求偏导
     k -= lr * (2 / n) * (err * x).sum()  # 梯度下降更新斜率
 w_gd = np.array([b, k])
 
